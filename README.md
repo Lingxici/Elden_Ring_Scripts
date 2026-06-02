@@ -80,24 +80,14 @@ WALK_2 = 3.4          # 第二段行走时间
 ### 安装虚拟手柄驱动
 
 1. **安装 vgamepad 库**
-
-```bash
-pip install vgamepad
-```
-
-1. **安装 ViGEmBus 驱动**（必需）
+   - 根据编译器提示安装所需软件库
+2. **安装 ViGEmBus 驱动**（必需）
    - 访问 ViGEmBus 官方仓库
    - 下载并安装最新版驱动
-2. **验证安装**
-
-```python
-from vgamepad import VX360Gamepad
-gp = VX360Gamepad()  # 不报错即成功
-```
 
 ### 使用方法
 
-- 直接启动即可，会比键盘版更稳定
+- 使用PyCharm启动即可，由于手柄的机制，长期运行会比键盘版更加稳定
 
 ---
 
